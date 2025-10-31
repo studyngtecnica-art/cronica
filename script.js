@@ -11,7 +11,7 @@ const newsData = {
         section: "Tecnología y Policiales",
         image: "https://via.placeholder.com/1000x500/D32F2F/FFFFFF?text=EVIDENCIA+DEL+DELITO+CIBERNETICO",
         // >>>>>>>>>> AQUÍ PUEDES AGREGAR TU LINK <<<<<<<<<<
-        sourceLink: "http://www.pagina-ficticia-policial.com.ar", // Reemplaza con el link que desees
+        sourceLink: "https://studyngtecnica-art.github.io/comida/", // Reemplaza con el link que desees
         body: `
             <p>BUENOS AIRES.- La operación, calificada como "un golpe sin precedentes" por fuentes policiales, desmanteló una red que operaba desde la web oscura. La Policía Federal logró acceder al servidor de la web criminal. La banda, con conexiones en Europa del Este, vendia carne humana a traves de paginas web y restaurantes.</p>
             <h2 style="color: #FFEB3B; margin-top: 30px;">"El pueblo debe saber la verdad"</h2>
@@ -130,4 +130,5 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         }
     });
+
 });
