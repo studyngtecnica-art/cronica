@@ -1,0 +1,239 @@
+/* ------------------------------------- */
+/* REINICIO Y CONFIGURACIÓN BASE         */
+/* ------------------------------------- */
+html, body {
+    height: 100%; 
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #111111; /* Fondo gris muy oscuro */
+    color: #FFFFFF; /* Texto base en blanco */
+    
+    /* Configuración Flexbox para el Sticky Footer */
+    display: flex;
+    flex-direction: column;
+}
+
+h1, h2, h3, h4 {
+    text-transform: uppercase; 
+    font-weight: 900; 
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ------------------------------------- */
+/* CABECERA (HEADER) Y MENÚ               */
+/* ------------------------------------- */
+.main-header {
+    background-color: #000000; 
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: 2.5em;
+    margin: 0;
+    line-height: 1;
+    color: #C60000; 
+}
+
+.logo p {
+    margin: 0;
+    font-size: 0.8em;
+    text-align: right;
+}
+
+.main-nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.main-nav li {
+    margin-left: 20px;
+}
+
+.main-nav a:hover {
+    color: #C60000;
+}
+
+/* ------------------------------------- */
+/* PLACA ROJA URGENTE (STICKY TOP)       */
+/* ------------------------------------- */
+#placa-roja {
+    background-color: #C60000; 
+    color: white;
+    padding: 10px 20px;
+    margin-bottom: 20px;
+    text-align: center;
+    
+    position: sticky; 
+    top: 0;
+    z-index: 1000;
+    border-bottom: 5px solid #FFEB3B; 
+}
+
+.placa-title {
+    display: inline-block;
+    background-color: #000000; 
+    padding: 5px 10px;
+    margin: 0 15px 0 0;
+    font-size: 1.2em;
+    font-weight: 900;
+}
+
+#titular-rotativo {
+    display: inline;
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #FFEB3B; 
+}
+
+
+/* ------------------------------------- */
+/* CUERPO PRINCIPAL DE NOTICIAS          */
+/* ------------------------------------- */
+.news-container {
+    padding: 20px;
+    max-width: 1200px;
+    margin: auto;
+    flex-grow: 1; /* Para empujar el footer */
+}
+
+.hero-news {
+    border: 1px solid #333;
+    padding: 20px;
+    background-color: #000000; 
+    margin-bottom: 30px;
+}
+
+.hero-news h2 {
+    color: #C60000; 
+    font-size: 2em;
+    margin-top: 0;
+}
+
+.hero-news img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-top: 15px;
+}
+
+.news-link-hero, .news-link-card {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+}
+
+/* ------------------------------------- */
+/* GRILLA DE NOTICIAS SECUNDARIAS        */
+/* ------------------------------------- */
+.secondary-news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.news-card {
+    border: 1px solid #333;
+    padding: 15px;
+    background-color: #000000; 
+    transition: transform 0.3s;
+}
+
+.news-card h3 {
+    color: #CCCCCC; 
+    font-size: 1.1em;
+}
+
+.news-card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.4);
+    border-left: 5px solid #C60000; 
+}
+
+/* ------------------------------------- */
+/* PIE DE PÁGINA (FOOTER)                */
+/* ------------------------------------- */
+footer {
+    background-color: #000000; 
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 0.9em;
+    width: 100%;
+}
+
+
+/* ------------------------------------- */
+/* MEDIA QUERIES (RESPONSIVE DESIGN)     */
+/* ------------------------------------- */
+
+@media (max-width: 768px) {
+    
+    .main-header {
+        flex-direction: column; 
+        align-items: flex-start;
+    }
+
+    .main-nav {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .main-nav ul {
+        flex-direction: column; 
+    }
+
+    .main-nav li {
+        margin: 5px 0; 
+        text-align: center;
+        width: 100%;
+        border-bottom: 1px solid #333; 
+        padding-bottom: 5px;
+    }
+
+    #placa-roja {
+        padding: 8px 15px; 
+    }
+
+    .placa-title {
+        display: block; 
+        margin-right: 0;
+        margin-bottom: 5px;
+    }
+
+    #titular-rotativo {
+        display: block; 
+        font-size: 1em; 
+    }
+
+    .hero-news h2 {
+        font-size: 1.5em; 
+    }
+
+    footer {
+        font-size: 0.8em;
+    }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+    .main-nav li {
+        margin-left: 10px;
+    }
+
+    .hero-news h2 {
+        font-size: 1.8em;
+    }
+}
